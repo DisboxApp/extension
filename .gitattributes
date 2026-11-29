@@ -1,0 +1,6 @@
+# Development files left out of the Chrome Web Store package (`npm run package`).
+/test export-ignore
+/package.json export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
+/README.md export-ignore
