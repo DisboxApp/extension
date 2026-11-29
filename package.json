@@ -1,0 +1,14 @@
+{
+  "name": "disbox-extension",
+  "private": true,
+  "type": "module",
+  "description": "Development scripts for the DisboxDownloader browser extension.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.js\"",
+    "check": "node --check background.js && node --check downloader.js",
+    "package": "git archive --format=zip --output=disbox-extension.zip HEAD"
+  }
+}
